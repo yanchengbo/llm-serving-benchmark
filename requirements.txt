@@ -1,0 +1,10 @@
+torch
+transformers
+accelerate
+sentencepiece
+protobuf
+aiohttp
+pandas
+numpy
+matplotlib
+tqdm
