@@ -4,7 +4,9 @@ accelerate
 sentencepiece
 protobuf
 aiohttp
+fastapi
 pandas
 numpy
 matplotlib
 tqdm
+uvicorn
